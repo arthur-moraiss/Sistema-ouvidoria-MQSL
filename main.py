@@ -1,4 +1,4 @@
-from parteFinal import *
+from metodos import *
 opcao = 1
 
 conexao = criarConexao('localhost','root','9013nhY$9013nhY$','ouvidoria')
