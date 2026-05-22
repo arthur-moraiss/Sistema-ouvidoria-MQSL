@@ -1,7 +1,7 @@
 from metodos import *
 opcao = 1
 
-conexao = criarConexao('localhost','root','9013nhY$9013nhY$','ouvidoria')
+conexao = criarConexao('localhost','root','123456','ouvidoria')
 
 while opcao != 7:
     print(f'''
